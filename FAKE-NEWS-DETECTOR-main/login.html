@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TruthEngine AI | Login</title>
+    <style>
+        :root { --bg: #0f172a; --card: #1e293b; --blue: #38bdf8; --text: #94a3b8; }
+        body { background: var(--bg); color: white; font-family: 'Inter', sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .auth-card { background: var(--card); padding: 2rem; border-radius: 16px; width: 100%; max-width: 400px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); text-align: center; }
+        input { width: 100%; padding: 12px; margin: 10px 0; background: #0f172a; border: 1px solid #334155; color: white; border-radius: 8px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background: var(--blue); color: #0f172a; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; margin-top: 10px; }
+        a { color: var(--blue); text-decoration: none; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div class="auth-card">
+        <h1 style="color: var(--blue);">TruthEngine AI</h1>
+        <p style="color: var(--text);">Secure Neural Access</p>
+        <form method="POST" action="/login">
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">LOGIN</button>
+        </form>
+        <p style="margin-top: 20px; font-size: 0.9rem; color: var(--text);">
+            New researcher? <a href="/signup">Create an account</a>
+        </p>
+    </div>
+</body>
+</html>
